@@ -1,7 +1,5 @@
 Guerrero del Arco Iris
 
-Guerrero del Arco Iris
-
 Aventura 3D de plataformas, acción y acertijos para jugar gratis en el navegador, en celular o computadora, sin descargar nada.
 
 ▶ Jugar
